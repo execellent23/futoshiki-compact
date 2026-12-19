@@ -1,6 +1,6 @@
 import os
 b, = os.listdir('/input')
-n, *a = map(int, open('/input/'+b).read().replace('>', '-1').replace('<', '1').split())
+n, *a = map(int, open('/input/'+b).read().replace('>','-1').replace('<','1').split())
 def main():
  if all(not a[a[j+1]+a[j]*n+~n]*a[a[j+4]+a[j+3]*n+~n] or a[a[j+1]+a[j]*n+~n]*a[j+2] < a[a[j+4]+a[j+3]*n+~n]*a[j+2] for j in range(n*n+1, len(a), 5)):
   for i in range(n*n):
