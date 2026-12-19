@@ -11,5 +11,6 @@ def main():
       main()
     a[i] = 0
     return
-  exit(print(*a[:n*n], file = open('/output/'+b[:-2]+'out', 'w')))
+  print(*a[:n*n], file = open('/output/'+b[:-2]+'out', 'w'))
+  exit()
 main()
